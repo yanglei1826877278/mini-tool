@@ -93,10 +93,10 @@ docker run -d \
 ```bash
 pnpm exec wrangler login
 pnpm cf:dry-run
-pnpm deploy
+pnpm cf:deploy
 ```
 
-`pnpm deploy` 会构建项目并发布到 Cloudflare，请确认已登录正确的 Cloudflare 账户。
+`pnpm cf:deploy` 会构建项目并发布到 Cloudflare，请确认已登录正确的 Cloudflare 账户。
 
 ## 项目结构
 
